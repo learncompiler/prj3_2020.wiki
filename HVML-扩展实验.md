@@ -5,3 +5,27 @@ HVML（the Hybrid Virtual Markup Language）是一种全新的、通用的、数
 ## 背景
 
 https://github.com/HVML/hvml-docs
+
+## 进度
+
+### Week 0
+
+~10.31
+
+在过去的一周里，我完成了对 HVML 的初步调研，在没有联系其创始人魏永明老师的情况下，我对 HVML 有了一个大致的认知，修正我此前开题答辩时的一些错误认识。
+
+在 10.31 晚的交流会后，我跟魏老师首次线下见面，再度明确了 HVML 的一些设计理念和工作任务。目前已经有了一个 HVML 计算器程序，它带有内嵌数组，可以经过迭代，生成 html，并在用户交互时响应。
+
+考虑到 observe 等标签来不及实现，因此我们下面几周的工作目标是目标是基于 init、iterate 等生成一个 HTML 文件。为了保证我与李煜宸两人工作独立性，魏老师将任务分成两部分：
+
+分工一：完成 v-Dom 生成、执行栈编写
+
+分工二：完成 json 求值表达式
+
+下一周的任务是先用 HVML 完成一个不带 observe 标签的无交互网页编写，它将有机会和之前的计算器例子一起作为 HVML 展示样例。
+
+### Week 1
+
+11.1~11.7
+
+过去一周里我学习了 HVML 的基本语法，改造了网上的一个 HTML-CSS-JavaSCript 混合的数字华容道程序。原项目地址为 https://github.com/Olusamimaths/8-Puzzle-Game-Js-Tutorial-Files ，我将它的 JavaScript 逻辑简化后改写成了一个不带交互的 HVML。目前还没有引入动态操作，我计划在后面再继续完善它，确保原来的 JavaSCript 确实被翻译成 HVML 或者被外部的 Python 实现。
