@@ -18,9 +18,9 @@ https://github.com/HVML/hvml-docs
 
 考虑到 observe 等标签来不及实现，因此我们下面几周的工作目标是目标是基于 init、iterate 等生成一个 HTML 文件。为了保证我与李煜宸两人工作独立性，魏老师将任务分成两部分：
 
-分工一：完成 v-Dom 生成、执行栈编写
+- 分工一：完成 v-Dom 生成、执行栈编写
 
-分工二：完成 json 求值表达式
+- 分工二：完成 json 求值表达式
 
 下一周的任务是先用 HVML 完成一个不带 observe 标签的无交互网页编写，它将有机会和之前的计算器例子一起作为 HVML 展示样例。
 
@@ -28,4 +28,8 @@ https://github.com/HVML/hvml-docs
 
 11.1~11.7
 
-过去一周里我学习了 HVML 的基本语法，改造了网上的一个 HTML-CSS-JavaSCript 混合的数字华容道程序。原项目地址为 https://github.com/Olusamimaths/8-Puzzle-Game-Js-Tutorial-Files ，我将它的 JavaScript 逻辑简化后改写成了一个不带交互的 HVML。目前还没有引入动态操作，我计划在后面再继续完善它，确保原来的 JavaSCript 确实被翻译成 HVML 或者被外部的 Python 实现。
+过去一周里我熟悉了 HVML 的基本语法，并速成了 JavaScript，然后改造了网上的一个 HTML-CSS-JavaSCript 混合的数字华容道程序。
+
+原项目地址为 https://github.com/Olusamimaths/8-Puzzle-Game-Js-Tutorial-Files ，我将它的 JavaScript 逻辑大幅度简化（将反人类的拖拽移动改成了 click 移动）以保证容易用 HVML 复现，然后改写成了一个不带交互的 HVML。
+
+我的 HVML 见 https://github.com/learncompiler/prj3_2020/blob/main/8-Puzzle-Game-Js-Tutorial-Files/index.hvml ，目前还没有引入动态操作，我计划在后面再继续完善它，确保原来的 JavaSCript 确实被翻译成 HVML 或者被外部的 Python 实现。
